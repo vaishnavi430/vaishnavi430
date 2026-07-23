@@ -120,7 +120,7 @@ Machine Learning project to predict Uber fares using historical ride data.
 
 ## 🤝 Connect With Me
 
-* 💼 LinkedIn: https://www.linkedin.com/in/linkedin.com/in/vaishnavi-patole-28b56a281
+* 💼 LinkedIn: https://www.linkedin.com/in/vaishnavi-patole-28b56a281
 * 📧 Email: vaishnavipatole1216@gmail.com
 
 ---
